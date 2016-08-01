@@ -4,7 +4,7 @@ Welcome to the frog-utils wiki!
 
 - frogtest
   * [x] option to save results in some (json) file
-  * [ ] command to compare two files (same as frogtptp) for regressions
+  * [x] command to compare two files (same as frogtptp) for regressions
 - frogweb
   * [ ] ditch the DB (simpler to just rely on json files)
   * [ ] list all JSON result files in some dir; on click, display detailed results
